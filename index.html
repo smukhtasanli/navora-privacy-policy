@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for Navora, a mobile GIS and satellite analysis application.">
+  <meta name="theme-color" content="#1f7a4d">
+  <title>Navora Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6faf7;
+      --surface: #ffffff;
+      --text: #17231d;
+      --muted: #5e6f66;
+      --line: #dfe9e3;
+      --green: #1f7a4d;
+      --green-dark: #145837;
+      --green-soft: #e8f5ee;
+      --gold: #d9a441;
+      --shadow: 0 22px 60px rgba(23, 35, 29, 0.10);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(31, 122, 77, 0.13), transparent 30rem),
+        linear-gradient(180deg, #fbfdfb 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--green-dark);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .page {
+      width: min(100%, 980px);
+      margin: 0 auto;
+      padding: 32px 18px 56px;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(31, 122, 77, 0.14);
+      border-radius: 28px;
+      background: linear-gradient(135deg, #ffffff 0%, #eff9f3 100%);
+      box-shadow: var(--shadow);
+      padding: clamp(28px, 6vw, 58px);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -80px;
+      top: -80px;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(217, 164, 65, 0.22), rgba(31, 122, 77, 0.08) 55%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 22px;
+      color: var(--green-dark);
+      font-size: 0.95rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      place-items: center;
+      border-radius: 14px;
+      background: var(--green);
+      color: #fff;
+      font-weight: 900;
+      letter-spacing: 0;
+      box-shadow: 0 12px 28px rgba(31, 122, 77, 0.25);
+    }
+
+    h1 {
+      max-width: 760px;
+      margin: 0;
+      font-size: clamp(2.2rem, 7vw, 4.6rem);
+      line-height: 1.04;
+      letter-spacing: 0;
+      color: #102018;
+    }
+
+    .lead {
+      max-width: 720px;
+      margin: 22px 0 0;
+      color: var(--muted);
+      font-size: clamp(1.02rem, 2.4vw, 1.22rem);
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+
+    .pill {
+      border: 1px solid rgba(31, 122, 77, 0.18);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.72);
+      color: var(--green-dark);
+      padding: 8px 13px;
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    main {
+      display: grid;
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    section {
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: var(--surface);
+      box-shadow: 0 10px 30px rgba(23, 35, 29, 0.06);
+      padding: clamp(22px, 4vw, 34px);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      color: #15261c;
+      font-size: clamp(1.28rem, 3vw, 1.8rem);
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .permission {
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: #fbfdfb;
+      padding: 16px;
+    }
+
+    .permission strong {
+      display: block;
+      color: var(--green-dark);
+      margin-bottom: 5px;
+    }
+
+    .notice {
+      border-left: 5px solid var(--green);
+      background: var(--green-soft);
+      border-radius: 16px;
+      padding: 16px 18px;
+      color: #1f3b2d;
+      font-weight: 650;
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      border-color: rgba(31, 122, 77, 0.25);
+      background: linear-gradient(135deg, #ffffff 0%, #edf8f1 100%);
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 44px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      background: var(--green);
+      color: #ffffff;
+      padding: 10px 18px;
+      font-weight: 800;
+      box-shadow: 0 14px 26px rgba(31, 122, 77, 0.24);
+    }
+
+    .button:hover {
+      background: var(--green-dark);
+      text-decoration: none;
+    }
+
+    footer {
+      margin-top: 22px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 720px) {
+      .page {
+        padding: 18px 12px 38px;
+      }
+
+      .hero,
+      section {
+        border-radius: 20px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact {
+        align-items: stretch;
+      }
+
+      .button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="brand" aria-label="Navora">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span>Navora</span>
+      </div>
+      <h1>Privacy Policy</h1>
+      <p class="lead">This Privacy Policy explains how Navora handles permissions, local data, map services, offline maps, GIS layers, and satellite analysis features in the Navora mobile application.</p>
+      <div class="meta" aria-label="Policy summary">
+        <span class="pill">Mobile GIS</span>
+        <span class="pill">Satellite analysis</span>
+        <span class="pill">Effective date: May 13, 2026</span>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>1. About Navora</h2>
+        <p>Navora is a mobile GIS and satellite analysis application designed for field data management, map-based work, GPS-supported field recording, offline map workflows, GIS layer management, and satellite index analysis such as vegetation and moisture monitoring.</p>
+        <p>The app is intended to help users work with maps, polygons, lines, points, imported GIS files, basemap services, offline map packages, and satellite-derived analysis tools in a practical mobile workflow.</p>
+      </section>
+
+      <section>
+        <h2>2. Data We Handle</h2>
+        <p>Navora may process information that the user creates, imports, or chooses to use inside the app. This may include map features, polygon boundaries, points, lines, field notes, imported GIS layers, coordinate files, offline map packages, and analysis outputs.</p>
+        <div class="notice">Navora does not sell user data to third parties.</div>
+        <p style="margin-top: 14px;">Data used for mapping, offline maps, GIS layers, and satellite analysis is used to provide application functionality. Where possible, imported files and generated field data are processed locally on the user's device.</p>
+      </section>
+
+      <section>
+        <h2>3. Permissions Used by the App</h2>
+        <p>Navora requests permissions only when they are needed for application functionality. Permissions are not used to sell user data or for unrelated tracking.</p>
+        <div class="grid">
+          <div class="permission">
+            <strong>Location</strong>
+            <span>Used for GPS positioning, centering the map on the user's location, recording field points, drawing polygons or tracks with GPS, and displaying location accuracy when the user enables GPS features.</span>
+          </div>
+          <div class="permission">
+            <strong>File access</strong>
+            <span>Used when the user imports or exports supported files such as Excel, CSV, KML, KMZ, GeoJSON, GIS layers, or offline map packages.</span>
+          </div>
+          <div class="permission">
+            <strong>Storage access</strong>
+            <span>Used to save app data, imported layers, exported files, cached map tiles where permitted, and user-selected offline map packages on the device.</span>
+          </div>
+          <div class="permission">
+            <strong>Internet access</strong>
+            <span>Used to load online map services, satellite data, basemap tiles, analysis resources, and other network features required by the app.</span>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>4. Maps, Offline Maps, GIS Layers, and Satellite Analysis</h2>
+        <p>Navora uses map services and basemap providers to display maps. Some map sources may be online-only, while supported offline workflows may store previously viewed areas, user-imported offline packages, or provider-permitted offline map data on the device.</p>
+        <p>GIS layers imported by the user are used to display and manage map objects such as polygons, lines, points, attributes, and field boundaries. Satellite analysis features may use map geometry and selected areas to calculate or display analysis results such as vegetation, moisture, or soil-related indicators.</p>
+        <p>Third-party map or satellite services may have their own terms and privacy practices. Navora uses these services only to provide mapping and analysis functionality inside the app.</p>
+      </section>
+
+      <section>
+        <h2>5. Analytics and Crash Reporting</h2>
+        <p>Navora may use optional analytics or crash reporting tools if they are enabled in a released version of the app. These tools help understand app stability, diagnose crashes, and improve performance.</p>
+        <p>If analytics or crash reporting is enabled, the collected information is used for app improvement and operational diagnostics. It is not used to sell personal data.</p>
+      </section>
+
+      <section>
+        <h2>6. Data Sharing</h2>
+        <p>Navora does not sell user data to third parties. Data may be shared only when required to provide app functionality, when the user chooses to export or share data, when a third-party map or satellite service is needed to provide requested content, or when required by law.</p>
+      </section>
+
+      <section>
+        <h2>7. Data Retention and User Control</h2>
+        <p>Data stored locally by Navora may remain on the device until the user deletes it, clears app cache, removes imported files or offline packages, or uninstalls the app. Users can manage app data through in-app controls where available and through Android system settings.</p>
+      </section>
+
+      <section>
+        <h2>8. Children's Privacy</h2>
+        <p>Navora is not designed to knowingly collect personal information from children. If you believe that a child has provided personal information through the app, please contact us so the issue can be reviewed.</p>
+      </section>
+
+      <section>
+        <h2>9. Changes to This Policy</h2>
+        <p>This Privacy Policy may be updated when Navora changes features, permissions, data handling, or legal requirements. The updated version will be published on this page with a revised effective date.</p>
+      </section>
+
+      <section class="contact">
+        <div>
+          <h2>Contact</h2>
+          <p>For privacy questions or requests related to Navora, contact:</p>
+          <p><a href="mailto:navora.app@gmail.com">navora.app@gmail.com</a></p>
+        </div>
+        <a class="button" href="mailto:navora.app@gmail.com">Email Navora</a>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Navora. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
